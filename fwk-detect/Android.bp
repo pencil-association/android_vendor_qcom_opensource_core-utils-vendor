@@ -33,9 +33,6 @@ cc_library_shared {
         "libutils",
         "liblog",
     ],
-    include_dirs: [
-        ".",
-    ],
     header_libs: [
         "jni_headers",
     ],
